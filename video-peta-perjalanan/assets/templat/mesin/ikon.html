@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>Periksa bangunan</title>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<script type="module">
+// Lembar contoh: 12 bangunan per gambar, dari sudut pandang yang mirip kamera video. Dipakai oleh: python mesin/buat.py ikon
+import * as THREE from 'three';
+const log = m => fetch('/log', { method: 'POST', body: String(m) });
+addEventListener('error', e => log('ERROR ' + e.message + ' baris ' + e.lineno)); addEventListener('unhandledrejection', e => log('REJECT ' + (e.reason?.stack ?? e.reason)));
+THREE.ColorManagement.enabled = false;
+const { Kit, LANDMARK } = await import('./models.js'); await import('./ikon.js');
+const N = new URLSearchParams(location.search).get('n').split(','), S = 480, R = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+R.setSize(S, S); R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap; R.outputColorSpace = THREE.LinearSRGBColorSpace;
+const mat = new THREE.MeshStandardMaterial({ vertexColors: true, flatShading: true, roughness: .94 }), cam = new THREE.PerspectiveCamera(30, 1, .1, 50); cam.position.set(.9, 2.3, 4.1); cam.lookAt(0, .42, 0);
+const c = document.createElement('canvas'), g = c.getContext('2d'); c.width = S * 4; c.height = S * 3;
+for (let h = 0; h * 12 < N.length; h++) { g.fillStyle = '#d9c8a0'; g.fillRect(0, 0, c.width, c.height);
+  for (const [i, n] of N.slice(h * 12, h * 12 + 12).entries()) { const s = new THREE.Scene(); s.background = new THREE.Color('#cdb98c'); const L = new THREE.DirectionalLight('#ffdba6', 2.9); L.position.set(-3, 5, 3); L.castShadow = true; L.shadow.mapSize.set(2048, 2048); for (const q of ['left', 'bottom']) L.shadow.camera[q] = -1.6; for (const q of ['right', 'top']) L.shadow.camera[q] = 1.6; L.shadow.normalBias = .01; s.add(L, new THREE.HemisphereLight('#dfe6ee', '#b98f5e', 1.15));
+    const k = new Kit(n.length * 7 + n.charCodeAt(0)); LANDMARK[n](k); if (k.stack.length) await log(`ERROR ${n}: push dan pop tidak seimbang`); if (k.p.some(x => !Number.isFinite(x))) await log(`ERROR ${n}: ada angka NaN`);
+    const m = k.mesh(mat), a = new THREE.Box3().setFromBufferAttribute(m.geometry.attributes.position); let rr = 0; for (let j = 0; j < k.p.length; j += 3) rr = Math.max(rr, Math.hypot(k.p[j], k.p[j + 2])); if (rr > 1.13 || a.max.y > 1.5) await log(`CATATAN ${n}: radius ${rr.toFixed(2)}, tinggi ${a.max.y.toFixed(2)}`);
+    s.add(m); R.render(s, cam); const x = i % 4 * S, y = (i / 4 | 0) * S; g.drawImage(R.domElement, x, y); g.fillStyle = '#3a2c1c'; g.font = '600 26px sans-serif'; g.fillText(n, x + 14, y + 34); m.geometry.dispose(); }
+  await fetch('/still?t=' + (h + 1), { method: 'POST', body: await new Promise(r => c.toBlob(r, 'image/jpeg', .9)) }); }
+await fetch('/done', { method: 'POST' });
+</script>
