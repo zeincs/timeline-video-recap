@@ -1,0 +1,7 @@
+# Jangan unggah riwayat lokasi dan hasil video pribadi
+*.json
+*.mp4
+!gambar/contoh-video.mp4
+timeline-sebelum-impor.txt
+__pycache__/
+.render-*/
