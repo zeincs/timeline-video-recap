@@ -1,0 +1,22 @@
+﻿VIDEO PETA PERJALANAN
+
+Perlu dipasang satu kali (Windows):
+  1. Google Chrome
+  2. Python 3      : winget install Python.Python.3.12
+  3. ffmpeg        : winget install Gyan.FFmpeg
+  Internet harus tersambung saat membuat video.
+
+Cara pakai, tanpa AI:
+  1. Buka timeline.txt, ketik perjalananmu, simpan.
+  2. Klik dua kali 1-CEK.bat. Pilih rasio layar dan durasi (ada sarannya),
+     lalu lihat pratinjaunya.
+  3. Klik dua kali 2-BUAT-VIDEO.bat. Video 60 detik butuh sekitar 7 menit.
+
+Dari file Google Maps (.json):
+  Seret file JSON-nya ke 0-DARI-GOOGLE-MAPS.bat, lalu pilih perjalanannya.
+  Android: Setelan > Lokasi > Layanan lokasi > Linimasa > Ekspor data Linimasa.
+  iPhone : Google Maps > foto profil > Linimasa > titik tiga > Setelan lokasi dan privasi > Ekspor.
+  File itu hanya dibaca di komputermu. Periksa lagi daftar di timeline.txt, lalu lanjut ke 1-CEK.bat.
+
+Cara pakai dengan Gemini atau ChatGPT:
+  Buka PROMPT-UNTUK-AI-LAIN.txt. AI menulis timeline-nya, komputermu yang membuat videonya.

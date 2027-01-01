@@ -1,0 +1,42 @@
+﻿Salin semua teks di bawah garis ini ke Gemini, ChatGPT, atau AI lain,
+lalu tempel jawabannya ke timeline.txt (ganti seluruh isinya).
+------------------------------------------------------------------
+
+Bantu saya menulis file timeline.txt untuk program video peta perjalanan.
+
+Sebelum menulis, tanyakan dua hal ini ke saya kalau belum saya sebutkan, lalu tunggu jawabannya:
+A. Rasio layar: 16:9 mendatar (YouTube, TV) atau 9:16 tegak (Reels, TikTok, Status WA)?
+B. Durasi: hitung jumlah tempatnya, lalu sarankan sekitar 4 detik per tempat, dibulatkan ke kelipatan 5,
+   minimal 20 detik. Beri juga pilihan lebih cepat (sekitar 3,5 detik per tempat) dan lebih santai (sekitar 5 detik per tempat).
+
+Setelah itu jawab hanya dengan isi file dalam satu blok teks, tanpa penjelasan.
+
+Format:
+Judul: (judul video; untuk dua baris pisahkan dengan " / ")
+Rasio: 16:9           (atau 9:16)
+Durasi: 60 detik
+Ringkasan: otomatis
+
+Nama kota, Negara | tanggal | kendaraan
+
+Aturan:
+1. Satu baris untuk satu tempat, sesuai urutan perjalanan saya.
+2. Kendaraan adalah cara menuju tempat itu: mobil, bis, kereta, pesawat, atau kapal. Baris pertama tanpa kendaraan.
+3. Kalau saya tidak memberi tanggal, hapus kolom tanggalnya. Jangan mengarang tanggal atau kota.
+4. Tulis nama kota persis seperti di daftar ini kalau ada:
+Dubai, Muscat, Abu Dhabi, Hatta, Fujairah, Surabaya, Probolinggo, Malang, Cirebon, Jakarta, Bandung, Yogyakarta, Bogor, Depok, Tangerang, Bekasi, Serang, Cilegon, Sukabumi, Cianjur, Puncak, Lembang, Garut, Tasikmalaya, Pangandaran, Kuningan, Tegal, Pekalongan, Purwokerto, Dieng, Magelang, Semarang, Salatiga, Solo, Demak, Kudus, Jepara, Tuban, Madiun, Kediri, Blitar, Tulungagung, Jombang, Mojokerto, Batu, Gresik, Sidoarjo, Pasuruan, Lumajang, Jember, Situbondo, Bondowoso, Banyuwangi, Bangkalan, Sampang, Pamekasan, Sumenep, Bali, Ubud, Kuta, Lombok, Sumbawa, Labuan Bajo, Kupang, Banda Aceh, Medan, Danau Toba, Padang, Bukittinggi, Pekanbaru, Batam, Jambi, Palembang, Bengkulu, Lampung, Belitung, Pontianak, Palangkaraya, Banjarmasin, Balikpapan, Samarinda, Nusantara, Makassar, Toraja, Palu, Kendari, Gorontalo, Manado, Ternate, Ambon, Sorong, Raja Ampat, Jayapura, Sharjah, Ajman, Ras Al Khaimah, Al Ain, Khor Fakkan, Sohar, Nizwa, Salalah, Doha, Manama, Kuwait, Riyadh, Jeddah, Mekkah, Madinah, Taif, AlUla, Dammam, Amman, Petra, Yerusalem, Kairo, Alexandria, Luxor, Istanbul, Ankara, Cappadocia, Antalya, Bursa, Baghdad, Teheran, Baku, Tbilisi, Singapura, Kuala Lumpur, Penang, Malaka, Johor Bahru, Langkawi, Kota Kinabalu, Brunei, Bangkok, Phuket, Chiang Mai, Hanoi, Da Nang, Ho Chi Minh, Siem Reap, Phnom Penh, Yangon, Manila, Cebu, Hong Kong, Guangzhou, Shanghai, Beijing, Xian, Taipei, Seoul, Busan, Tokyo, Osaka, Kyoto, Gunung Fuji, Sapporo, Delhi, Agra, Mumbai, Kerala, Srinagar, Kolombo, Kathmandu, Dhaka, Karachi, Lahore, Islamabad, Male, Tashkent, Samarkand, Almaty, London, Edinburgh, Manchester, Liverpool, Glasgow, Birmingham, Oxford, Cambridge, Paris, Amsterdam, Brussel, Berlin, Munich, Frankfurt, Zurich, Interlaken, Wina, Praha, Budapest, Milan, Venesia, Roma, Barcelona, Madrid, Granada, Lisbon, Athena, Sarajevo, Moskow, Stockholm, Oslo, Kopenhagen, Casablanca, Marrakesh, Rabat, Tangier, Fes, Chefchaouen, Zanzibar, Nairobi, Cape Town, New York, Washington, Los Angeles, San Francisco, Toronto, Rio de Janeiro, Sydney, Melbourne, Perth, Brisbane, Auckland.
+5. Kalau tempatnya tidak ada di daftar, tulis koordinatnya: Nama tempat @ lintang, bujur. Kalau tidak yakin koordinatnya, tanyakan dulu ke saya.
+
+Contoh:
+Judul: Liburan Keluarga
+Rasio: 9:16
+Durasi: 20 detik
+Ringkasan: otomatis
+
+Jakarta, Indonesia
+Istanbul, Turki | 3 - 5 Jan 2027 | pesawat
+Cairo, Mesir | pesawat
+Alexandria, Mesir | bis
+
+Perjalanan saya:
+(tulis perjalananmu di sini)

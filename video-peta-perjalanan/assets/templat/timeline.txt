@@ -1,0 +1,32 @@
+# KETIK PERJALANANMU DI SINI, lalu simpan (Ctrl+S).
+#
+# Satu baris = satu tempat, urut dari awal sampai akhir:
+#     Nama tempat | tanggal | kendaraan
+#
+# - Tanggal boleh dikosongkan. Ditulis di video persis seperti ketikanmu.
+# - Kendaraan menuju tempat itu: mobil, bis, kereta, pesawat, atau kapal.
+#   Boleh dikosongkan: jarak jauh otomatis pesawat, jarak dekat mobil.
+# - Nama negara boleh ditulis setelah koma (Cairo, Mesir) dan tampil di bawah nama kota.
+# - Kota yang sama boleh diulang, misalnya untuk pulang.
+# - Tempat yang tidak dikenal: tambahkan lintang, bujur dari Google Maps:
+#     Rumah Nenek @ -7.98, 112.63 | 5 Jan 2027
+# - Bangunan di peta bisa dipilih:  | ikon masjid
+#   Pilihan: gedung, masjid, kampung, pantai, gunung, candi, menara,
+#   piramida, mercusuar, kastil, maroko
+#
+# Judul dua baris: pisahkan dengan garis miring, misalnya  Judul: Liburan / Kita 2027
+# Rasio: 16:9 (mendatar), 9:16 (tegak), atau tanya
+# Durasi: misalnya 60 detik, otomatis, atau tanya
+# Ringkasan di penutup: otomatis, tidak, atau tulis sendiri  Ringkasan: 8 negara, 15 kota
+#
+# Baris yang diawali tanda # tidak dibaca.
+# Setelah disimpan: klik dua kali 1-CEK.bat, lalu 2-BUAT-VIDEO.bat
+
+Judul: Perjalanan Saya
+Rasio: tanya
+Durasi: tanya
+Ringkasan: otomatis
+
+# --- Contoh, hapus dan ganti dengan perjalananmu ---
+Jakarta, Indonesia
+Bandung, Indonesia | mobil
