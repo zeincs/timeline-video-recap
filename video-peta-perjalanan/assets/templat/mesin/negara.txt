@@ -1,0 +1,64 @@
+# Negara: kota (nama pertama di kota.txt). Kota yang tidak ditulis di sini dianggap di Indonesia.
+UEA: Dubai, Abu Dhabi, Hatta, Fujairah, Sharjah, Ajman, Ras Al Khaimah, Al Ain, Khor Fakkan
+Oman: Muscat, Sohar, Nizwa, Salalah
+Qatar: Doha
+Bahrain: Manama
+Kuwait: Kuwait
+Arab Saudi: Riyadh, Jeddah, Mekkah, Madinah, Taif, AlUla, Dammam
+Yordania: Amman, Petra
+Palestina: Yerusalem
+Mesir: Kairo, Alexandria, Luxor
+Turki: Istanbul, Ankara, Cappadocia, Antalya, Bursa
+Irak: Baghdad
+Iran: Teheran
+Azerbaijan: Baku
+Georgia: Tbilisi
+Singapura: Singapura
+Malaysia: Kuala Lumpur, Penang, Malaka, Johor Bahru, Langkawi, Kota Kinabalu
+Brunei: Brunei
+Thailand: Bangkok, Phuket, Chiang Mai
+Vietnam: Hanoi, Da Nang, Ho Chi Minh
+Kamboja: Siem Reap, Phnom Penh
+Myanmar: Yangon
+Filipina: Manila, Cebu
+Hong Kong: Hong Kong
+Cina: Guangzhou, Shanghai, Beijing, Xian
+Taiwan: Taipei
+Korea Selatan: Seoul, Busan
+Jepang: Tokyo, Osaka, Kyoto, Gunung Fuji, Sapporo
+India: Delhi, Agra, Mumbai, Kerala, Srinagar
+Sri Lanka: Kolombo
+Nepal: Kathmandu
+Bangladesh: Dhaka
+Pakistan: Karachi, Lahore, Islamabad
+Maladewa: Male
+Uzbekistan: Tashkent, Samarkand
+Kazakhstan: Almaty
+Inggris: London, Manchester, Liverpool, Birmingham, Oxford, Cambridge
+Skotlandia: Edinburgh, Glasgow
+Prancis: Paris
+Belanda: Amsterdam
+Belgia: Brussel
+Jerman: Berlin, Munich, Frankfurt
+Swiss: Zurich, Interlaken
+Austria: Wina
+Ceko: Praha
+Hungaria: Budapest
+Italia: Milan, Venesia, Roma
+Spanyol: Barcelona, Madrid, Granada
+Portugal: Lisbon
+Yunani: Athena
+Bosnia: Sarajevo
+Rusia: Moskow
+Swedia: Stockholm
+Norwegia: Oslo
+Denmark: Kopenhagen
+Maroko: Casablanca, Marrakesh, Rabat, Tangier, Fes, Chefchaouen
+Tanzania: Zanzibar
+Kenya: Nairobi
+Afrika Selatan: Cape Town
+Amerika Serikat: New York, Washington, Los Angeles, San Francisco
+Kanada: Toronto
+Brasil: Rio de Janeiro
+Australia: Sydney, Melbourne, Perth, Brisbane
+Selandia Baru: Auckland

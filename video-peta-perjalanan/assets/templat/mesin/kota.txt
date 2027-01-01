@@ -1,0 +1,235 @@
+# Nama/alias ; lintang ; bujur ; bangunan[:jenis kota] [; lintang bangunan ; bujur bangunan ; ukuran]
+# jenis kota mengatur lingkungannya: besar, sedang, kecil, pantai, gunung. Bangunan ada di models.js dan ikon.js
+Dubai;25.04;55.43;dubai;24.99;55.27;0.27
+Muscat/Maskat;23.53;58.17;muscat;23.42;58.47;0.27
+Abu Dhabi;24.35;54.71;abudhabi;24.24;54.40;0.27
+Hatta;24.79;56.12;hatta;24.85;55.98;0.2
+Fujairah;25.09;56.31;fujairah;25.17;56.22;0.1
+Surabaya;-7.33;112.72;surabaya;-7.30;112.55;0.21
+Probolinggo/Bromo/Gunung Bromo;-7.81;113.17;probolinggo;-7.96;112.95;0.2
+Malang;-8.02;112.63;malang;-8.02;112.45;0.17
+Cirebon;-6.80;108.48;cirebon;-6.86;108.23;0.22
+Jakarta;-6.27;106.88;jakarta;-6.28;106.67;0.25
+Bandung;-6.95;107.67;bandung;-6.97;107.40;0.25
+Yogyakarta/Jogja/Yogya/Jogjakarta;-7.79;110.40;yogya;-7.74;110.16;0.23
+# Jawa
+Bogor;-6.60;106.80;kebunraya:sedang
+Depok;-6.40;106.82;kubahemas:besar
+Tangerang;-6.18;106.63;azhom:besar
+Bekasi;-6.24;107.00;piramidabalik:besar
+Serang;-6.12;106.15;banten:sedang
+Cilegon;-6.02;106.05;kotabaja:sedang
+Sukabumi;-6.92;106.93;airterjun:kecil
+Cianjur;-6.82;107.14;megalitik:kecil
+Puncak;-6.70;106.99;kebunteh:gunung
+Lembang;-6.81;107.62;kawah:gunung
+Garut;-7.22;107.90;cangkuang:gunung
+Tasikmalaya;-7.33;108.22;payung:sedang
+Pangandaran;-7.68;108.65;perahulayar:pantai
+Kuningan;-6.98;108.48;kudawindu:sedang
+Tegal;-6.88;109.14;menarair:sedang
+Pekalongan;-6.90;109.68;batik:sedang
+Purwokerto;-7.42;109.24;teratai:sedang
+Dieng/Wonosobo;-7.30;109.91;dieng:gunung
+Magelang/Borobudur;-7.55;110.22;candi
+Semarang;-7.02;110.42;lawangsewu:sedang
+Salatiga;-7.33;110.50;joglo:kecil
+Solo/Surakarta;-7.57;110.82;keraton:sedang
+Demak;-6.90;110.64;demak:kecil
+Kudus;-6.80;110.84;kudus:kecil
+Jepara;-6.60;110.68;kurakura:pantai
+Tuban;-6.95;112.05;kepiting:sedang
+Madiun;-7.63;111.52;joglo:kecil
+Kediri;-7.82;112.02;gumul:sedang
+Blitar;-8.10;112.16;penataran:kecil
+Tulungagung;-8.07;111.90;joglo:kecil
+Jombang;-7.55;112.23;ringincontong:kecil
+Mojokerto;-7.47;112.43;candibata:kecil
+Batu;-7.87;112.52;apel:gunung
+Gresik;-7.17;112.62;giri:sedang
+Sidoarjo;-7.45;112.70;joglo:sedang
+Pasuruan;-7.65;112.90;chengho:sedang
+Lumajang;-8.13;113.22;airterjun:gunung
+Jember;-8.17;113.70;baitulamien:sedang
+Situbondo;-7.72;114.00;savana:kecil
+Bondowoso;-7.91;113.82;kawah:gunung
+Banyuwangi;-8.22;114.34;gandrung:kecil
+Bangkalan;-7.03;112.76;suramadu:kecil
+Sampang;-7.15;113.25;karapan:kecil
+Pamekasan;-7.13;113.47;areklancor:kecil
+Sumenep/Madura;-7.02;113.86;sumenep:kecil
+# Bali dan Nusa Tenggara
+Bali/Denpasar;-8.62;115.20;pura:sedang
+Ubud;-8.50;115.26;pura:kecil
+Kuta;-8.72;115.18;tanahlot:pantai
+Lombok/Mataram;-8.58;116.15;lumbung:kecil
+Sumbawa;-8.55;117.42;dalamloka:kecil
+Labuan Bajo/Komodo;-8.50;119.90;phinisi:pantai
+Kupang;-10.17;123.65;sasando:sedang
+# Sumatra
+Banda Aceh/Aceh;5.50;95.34;baiturrahman:sedang
+Medan;3.58;98.67;maimun:sedang
+Danau Toba/Parapat;2.67;98.93;batak:gunung
+Padang;-0.93;100.40;gadang:sedang
+Bukittinggi;-0.30;100.37;jamgadang:gunung
+Pekanbaru;0.52;101.45;annur:sedang
+Batam;1.05;104.02;barelang:sedang
+Jambi;-1.60;103.61;gentala:sedang
+Palembang;-2.98;104.75;ampera:sedang
+Bengkulu;-3.79;102.30;rafflesia:kecil
+Lampung/Bandar Lampung;-5.40;105.25;siger:sedang
+Belitung;-2.75;107.75;batusatam:pantai
+# Kalimantan, Sulawesi, Maluku, Papua
+Pontianak;-0.03;109.34;khatulistiwa:sedang
+Palangkaraya;-2.21;113.92;betang:kecil
+Banjarmasin;-3.32;114.60;bekantan:sedang
+Balikpapan;-1.22;116.85;kilang:besar
+Samarinda;-0.50;117.15;islamiccenter:sedang
+Nusantara/IKN;-0.97;116.70;garuda:kecil
+Makassar;-5.15;119.46;phinisi:sedang
+Toraja;-3.05;119.85;tongkonan:kecil
+Palu;-0.90;119.88;jembatanlengkung:kecil
+Kendari;-3.98;122.50;masjidapung:sedang
+Gorontalo;0.55;123.06;otanaha:kecil
+Manado;1.47;124.85;yesus:sedang
+Ternate;0.80;127.37;rempah:pantai
+Ambon;-3.68;128.19;gong:kecil
+Sorong;-0.88;131.30;pagodasorong:pantai
+Raja Ampat;-0.45;130.80;rajaampat:pantai
+Jayapura;-2.58;140.65;jembatanlengkung:kecil
+# Teluk dan Timur Tengah
+Sharjah;25.33;55.42;alnoor:besar
+Ajman;25.40;55.50;bentengajman:sedang
+Ras Al Khaimah;25.75;55.97;dhayah:sedang
+Al Ain;24.20;55.74;oasis:kecil
+Khor Fakkan;25.34;56.34;khorfakkan:kecil
+Sohar;24.34;56.70;bentengsohar:sedang
+Nizwa;22.93;57.53;bentengbulat:kecil
+Salalah;17.05;54.10;salalah:sedang
+Doha/Qatar;25.28;51.50;doha:besar
+Manama/Bahrain;26.20;50.56;manama:besar
+Kuwait;29.35;47.95;kuwait:besar
+Riyadh;24.71;46.68;riyadh:besar
+Jeddah;21.50;39.22;jeddah:besar
+Mekkah/Makkah/Mekah/Mecca;21.42;39.83;mekkah
+Madinah/Medina;24.47;39.61;madinah
+Taif;21.27;40.42;taif:sedang
+AlUla/Al Ula;26.62;37.92;hegra:gunung
+Dammam;26.40;50.05;ithra:besar
+Amman;31.95;35.93;amman:sedang
+Petra;30.33;35.44;petra:gunung
+Yerusalem/Jerusalem/Al Quds;31.78;35.22;alaqsa:sedang
+Kairo/Cairo;30.04;31.24;piramida
+Alexandria/Iskandariyah;31.12;29.95;mercusuar
+Luxor;25.69;32.64;luxor:kecil
+Istanbul;41.05;28.85;istanbul:besar
+Ankara;39.93;32.86;anitkabir:sedang
+Cappadocia/Kapadokia;38.64;34.83;cappadocia:gunung
+Antalya;36.95;30.70;yivli:sedang
+Bursa;40.19;29.06;ulucami:besar
+Baghdad;33.31;44.37;syahid:besar
+Teheran/Tehran;35.69;51.39;azadi:besar
+Baku;40.40;49.85;baku:besar
+Tbilisi;41.72;44.79;tbilisi:sedang
+# Asia
+Singapura/Singapore;1.26;103.95;singapura;1.30;103.75;0.15
+Kuala Lumpur/KL;3.14;101.69;petronas
+Penang;5.40;100.33;penang:sedang
+Malaka/Melaka;2.22;102.27;malaka:sedang
+Johor Bahru;1.52;103.74;bukittimbalan:besar
+Langkawi;6.35;99.80;elang:pantai
+Kota Kinabalu;5.97;116.10;kinabalu:gunung
+Brunei/Bandar Seri Begawan;4.88;114.93;brunei:sedang
+Bangkok;13.75;100.52;watarun:besar
+Phuket;7.95;98.35;karst:pantai
+Chiang Mai;18.79;98.98;doisuthep:sedang
+Hanoi;21.03;105.83;hanoi:besar
+Da Nang;16.03;108.18;jembatannaga:sedang
+Ho Chi Minh/Saigon;10.80;106.68;saigon:besar
+Siem Reap/Angkor Wat;13.38;103.86;angkor:kecil
+Phnom Penh;11.56;104.92;phnompenh:sedang
+Yangon;16.85;96.15;shwedagon:sedang
+Manila;14.60;121.02;manila:besar
+Cebu;10.33;123.88;salib:sedang
+Hong Kong;22.37;114.13;hongkong:besar
+Guangzhou;23.13;113.26;canton:besar
+Shanghai;31.20;121.45;shanghai:besar
+Beijing;39.90;116.40;kuillangit:besar
+Xian;34.34;108.94;menaralonceng:besar
+Taipei;25.02;121.52;taipei101:besar
+Seoul;37.55;126.99;seoul:besar
+Busan;35.20;129.05;busan:sedang
+Tokyo;35.70;139.65;tokyo:besar
+Osaka;34.68;135.52;kastiljepang:besar
+Kyoto;35.01;135.76;kyoto:sedang
+Gunung Fuji/Fuji;35.36;138.73;fuji:gunung
+Sapporo;43.06;141.35;sapporo:sedang
+Delhi/New Delhi;28.61;77.21;indiagate:besar
+Agra;27.18;78.01;tajmahal:sedang
+Mumbai;19.10;72.90;gateway:besar
+Kerala/Kochi;9.97;76.35;kerala:kecil
+Srinagar/Kashmir;34.08;74.80;srinagar:gunung
+Kolombo/Colombo;6.93;79.90;lotustower:sedang
+Kathmandu/Nepal;27.71;85.32;kathmandu:sedang
+Dhaka;23.81;90.41;dhaka:besar
+Karachi;24.90;67.05;quaid:besar
+Lahore;31.55;74.34;badshahi:sedang
+Islamabad;33.68;73.05;faisal:sedang
+Male/Maladewa/Maldives;4.18;73.51;maladewa:pantai
+Tashkent;41.30;69.24;hastimam:sedang
+Samarkand;39.65;66.96;registan:sedang
+Almaty;43.24;76.89;zenkov:sedang
+# Eropa
+London;51.50;-0.12;london
+Edinburgh/Edinburg;55.90;-3.25;kastil
+Manchester;53.48;-2.24;balaikota
+Liverpool;53.42;-2.90;balaikota
+Glasgow;55.86;-4.25;balaikota
+Birmingham;52.48;-1.89;balaikota
+Oxford;51.75;-1.26;radcliffe:sedang
+Cambridge;52.20;0.12;kingschapel:sedang
+Paris;48.86;2.35;menara
+Amsterdam;52.37;4.90;kincir:sedang
+Brussel;50.85;4.35;atomium:sedang
+Berlin;52.52;13.40;brandenburg:besar
+Munich/Muenchen;48.14;11.58;frauenkirche:sedang
+Frankfurt;50.11;8.68;romer:besar
+Zurich;47.38;8.54;zurich:sedang
+Interlaken;46.68;7.85;alpen:gunung
+Wina/Vienna;48.21;16.37;stephansdom:sedang
+Praha/Prague;50.08;14.44;praha:sedang
+Budapest;47.50;19.04;budapest:sedang
+Milan;45.46;9.19;duomo:besar
+Venesia/Venice;45.50;12.25;venesia:kecil
+Roma/Rome;41.90;12.50;koloseum:besar
+Barcelona;41.42;2.13;sagrada:besar
+Madrid;40.42;-3.70;madrid:besar
+Granada;37.18;-3.60;alhambra:kecil
+Lisbon;38.75;-9.15;belem:sedang
+Athena/Athens;38.02;23.75;parthenon:besar
+Sarajevo;43.86;18.41;sarajevo:kecil
+Moskow/Moscow;55.75;37.62;basil:besar
+Stockholm;59.33;17.95;stockholm:sedang
+Oslo;59.95;10.75;oslo:sedang
+Kopenhagen/Copenhagen;55.68;12.45;nyhavn:sedang
+# Afrika, Amerika, Australia
+Casablanca;33.55;-7.55;hassan:sedang
+Marrakesh/Marrakech/Marakesh/Marakes/Marakech;31.63;-8.00;maroko
+Rabat;33.98;-6.78;maroko
+Tangier/Tanger;35.70;-5.80;mercusuar
+Fes/Fez;34.03;-5.00;babfes:sedang
+Chefchaouen;35.17;-5.27;kotabiru:kecil
+Zanzibar;-6.15;39.30;zanzibar:pantai
+Nairobi;-1.29;36.82;nairobi:sedang
+Cape Town;-33.90;18.55;tablemountain:sedang
+New York;40.75;-73.95;liberty:besar
+Washington;38.90;-77.04;capitol:sedang
+Los Angeles;34.08;-118.20;hollywood:besar
+San Francisco;37.72;-122.42;goldengate:sedang
+Toronto;43.70;-79.42;cntower:besar
+Rio de Janeiro;-22.90;-43.30;kristus:sedang
+Sydney;-33.85;151.05;operasydney:besar
+Melbourne;-37.80;145.00;flinders:besar
+Perth;-31.95;115.90;lonceng:sedang
+Brisbane;-27.47;153.00;storybridge:sedang
+Auckland;-36.90;174.78;skytower:sedang
